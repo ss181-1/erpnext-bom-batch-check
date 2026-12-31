@@ -1,0 +1,3172 @@
+{
+  "time": "2026-12-31T09:45:38.499144+00:00",
+  "bom": "BOM-LAB49560-WHITE-001",
+  "output": 1000.0,
+  "ingredients": [
+    {
+      "item_code": "LAB49560-CLAY",
+      "item_name": "China Clay Grade A",
+      "stock_qty": 180.0,
+      "stock_uom": "Kg"
+    },
+    {
+      "item_code": "LAB49560-TIO2",
+      "item_name": "Titanium Dioxide",
+      "stock_qty": 100.0,
+      "stock_uom": "Kg"
+    },
+    {
+      "item_code": "LAB49560-WATER",
+      "item_name": "Water",
+      "stock_qty": 400.0,
+      "stock_uom": "Litre"
+    }
+  ],
+  "warehouses": {
+    "LAB49560 - HXTL": {
+      "original": [
+        {
+          "item": "LAB49560-CLAY",
+          "description": "",
+          "from_bom_no": "BOM-LAB49560-WHITE-001",
+          "manufacturer": "",
+          "manufacturer_part_number": "",
+          "qty_per_unit": "0.18",
+          "available_qty": "220.00",
+          "required_qty": "180.00",
+          "difference_qty": "40.00",
+          "last_purchase_rate": "¥ 0.00"
+        },
+        {
+          "item": "LAB49560-TIO2",
+          "description": "",
+          "from_bom_no": "BOM-LAB49560-WHITE-001",
+          "manufacturer": "",
+          "manufacturer_part_number": "",
+          "qty_per_unit": "0.10",
+          "available_qty": "260.00",
+          "required_qty": "100.00",
+          "difference_qty": "160.00",
+          "last_purchase_rate": "¥ 0.00"
+        },
+        {
+          "item": "LAB49560-WATER",
+          "description": "",
+          "from_bom_no": "BOM-LAB49560-WHITE-001",
+          "manufacturer": "",
+          "manufacturer_part_number": "",
+          "qty_per_unit": "0.40",
+          "available_qty": "1,000.00",
+          "required_qty": "400.00",
+          "difference_qty": "600.00",
+          "last_purchase_rate": "¥ 0.00"
+        },
+        {},
+        {
+          "item": "Maximum Producible Items",
+          "description": 1222,
+          "from_bom_no": "",
+          "manufacturer": "",
+          "manufacturer_part_number": "",
+          "qty_per_unit": "",
+          "available_qty": "",
+          "required_qty": "",
+          "difference_qty": "",
+          "last_purchase_rate": "",
+          "bold": 1
+        }
+      ],
+      "batches": [
+        {
+          "item_code": "LAB49560-CLAY",
+          "batch_no": "49560-AK55",
+          "warehouse": "LAB49560 - HXTL",
+          "expiry_date": null,
+          "balance_qty": 120.0
+        },
+        {
+          "item_code": "LAB49560-CLAY",
+          "batch_no": "49560-AM48",
+          "warehouse": "LAB49560 - HXTL",
+          "expiry_date": null,
+          "balance_qty": 100.0
+        },
+        {
+          "item_code": "LAB49560-TIO2",
+          "batch_no": "49560-R666",
+          "warehouse": "LAB49560 - HXTL",
+          "expiry_date": null,
+          "balance_qty": 120.0
+        },
+        {
+          "item_code": "LAB49560-TIO2",
+          "batch_no": "49560-R800",
+          "warehouse": "LAB49560 - HXTL",
+          "expiry_date": null,
+          "balance_qty": 140.0
+        }
+      ],
+      "entries": [
+        {
+          "name": "MAT-STE-2026-00001",
+          "docstatus": 1,
+          "stock_entry_type": "Material Receipt"
+        }
+      ]
+    },
+    "PASS49560 - HXTL": {
+      "original": [
+        {
+          "item": "LAB49560-CLAY",
+          "description": "",
+          "from_bom_no": "BOM-LAB49560-WHITE-001",
+          "manufacturer": "",
+          "manufacturer_part_number": "",
+          "qty_per_unit": "0.18",
+          "available_qty": "350.00",
+          "required_qty": "180.00",
+          "difference_qty": "170.00",
+          "last_purchase_rate": "¥ 0.00"
+        },
+        {
+          "item": "LAB49560-TIO2",
+          "description": "",
+          "from_bom_no": "BOM-LAB49560-WHITE-001",
+          "manufacturer": "",
+          "manufacturer_part_number": "",
+          "qty_per_unit": "0.10",
+          "available_qty": "120.00",
+          "required_qty": "100.00",
+          "difference_qty": "20.00",
+          "last_purchase_rate": "¥ 0.00"
+        },
+        {
+          "item": "LAB49560-WATER",
+          "description": "",
+          "from_bom_no": "BOM-LAB49560-WHITE-001",
+          "manufacturer": "",
+          "manufacturer_part_number": "",
+          "qty_per_unit": "0.40",
+          "available_qty": "3,000.00",
+          "required_qty": "400.00",
+          "difference_qty": "2,600.00",
+          "last_purchase_rate": "¥ 0.00"
+        },
+        {},
+        {
+          "item": "Maximum Producible Items",
+          "description": 1200,
+          "from_bom_no": "",
+          "manufacturer": "",
+          "manufacturer_part_number": "",
+          "qty_per_unit": "",
+          "available_qty": "",
+          "required_qty": "",
+          "difference_qty": "",
+          "last_purchase_rate": "",
+          "bold": 1
+        }
+      ],
+      "batches": [
+        {
+          "item_code": "LAB49560-CLAY",
+          "batch_no": "49560-AK55",
+          "warehouse": "PASS49560 - HXTL",
+          "expiry_date": null,
+          "balance_qty": 200.0
+        },
+        {
+          "item_code": "LAB49560-CLAY",
+          "batch_no": "49560-AM48",
+          "warehouse": "PASS49560 - HXTL",
+          "expiry_date": null,
+          "balance_qty": 150.0
+        },
+        {
+          "item_code": "LAB49560-TIO2",
+          "batch_no": "49560-R666",
+          "warehouse": "PASS49560 - HXTL",
+          "expiry_date": null,
+          "balance_qty": 120.0
+        }
+      ],
+      "entries": [
+        {
+          "name": "MAT-STE-2026-00002",
+          "docstatus": 1,
+          "stock_entry_type": "Material Receipt"
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 666,
+        "mode": "Off",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 119.88,
+          "total_qty": 220.0,
+          "available": 220.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1222.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 66.6,
+          "total_qty": 260.0,
+          "available": 260.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2600.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.4,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 667,
+        "mode": "Off",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 120.06,
+          "total_qty": 220.0,
+          "available": 220.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1222.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 66.7,
+          "total_qty": 260.0,
+          "available": 260.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2600.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.8,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1000,
+        "mode": "Off",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 180.0,
+          "total_qty": 220.0,
+          "available": 220.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1222.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 100.0,
+          "total_qty": 260.0,
+          "available": 260.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2600.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 400.0,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1200,
+        "mode": "Off",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 216.0,
+          "total_qty": 220.0,
+          "available": 220.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1222.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 120.0,
+          "total_qty": 260.0,
+          "available": 260.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2600.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 480.0,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1222,
+        "mode": "Off",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 219.96,
+          "total_qty": 220.0,
+          "available": 220.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1222.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 122.2,
+          "total_qty": 260.0,
+          "available": 260.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2600.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 488.8,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1223,
+        "mode": "Off",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 220.14,
+          "total_qty": 220.0,
+          "available": 220.0,
+          "gap": 0.14,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1222.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 122.3,
+          "total_qty": 260.0,
+          "available": 260.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2600.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 489.2,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 2501,
+        "mode": "Off",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 450.18,
+          "total_qty": 220.0,
+          "available": 220.0,
+          "gap": 230.18,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1222.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 250.1,
+          "total_qty": 260.0,
+          "available": 260.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2600.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 1000.4,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.4,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 666,
+        "mode": "On",
+        "critical": "Clay"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 119.88,
+          "total_qty": 220.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-AK55",
+          "max_l": 666.0,
+          "limit_l": 666.0,
+          "details": "49560-AK55: 120 OK / 49560-AM48: 100 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 66.6,
+          "total_qty": 260.0,
+          "available": 260.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2600.0,
+          "limit_l": 666.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.4,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 666.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 667,
+        "mode": "On",
+        "critical": "Clay"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 120.06,
+          "total_qty": 220.0,
+          "available": 120.0,
+          "gap": 0.06,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 666.0,
+          "limit_l": 666.0,
+          "details": "49560-AK55: 120 NO / 49560-AM48: 100 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 66.7,
+          "total_qty": 260.0,
+          "available": 260.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2600.0,
+          "limit_l": 666.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.8,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 666.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1000,
+        "mode": "On",
+        "critical": "Clay"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 180.0,
+          "total_qty": 220.0,
+          "available": 120.0,
+          "gap": 60.0,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 666.0,
+          "limit_l": 666.0,
+          "details": "49560-AK55: 120 NO / 49560-AM48: 100 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 100.0,
+          "total_qty": 260.0,
+          "available": 260.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2600.0,
+          "limit_l": 666.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 400.0,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 666.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1200,
+        "mode": "On",
+        "critical": "Clay"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 216.0,
+          "total_qty": 220.0,
+          "available": 120.0,
+          "gap": 96.0,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 666.0,
+          "limit_l": 666.0,
+          "details": "49560-AK55: 120 NO / 49560-AM48: 100 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 120.0,
+          "total_qty": 260.0,
+          "available": 260.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2600.0,
+          "limit_l": 666.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 480.0,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 666.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1222,
+        "mode": "On",
+        "critical": "Clay"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 219.96,
+          "total_qty": 220.0,
+          "available": 120.0,
+          "gap": 99.96,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 666.0,
+          "limit_l": 666.0,
+          "details": "49560-AK55: 120 NO / 49560-AM48: 100 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 122.2,
+          "total_qty": 260.0,
+          "available": 260.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2600.0,
+          "limit_l": 666.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 488.8,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 666.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1223,
+        "mode": "On",
+        "critical": "Clay"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 220.14,
+          "total_qty": 220.0,
+          "available": 120.0,
+          "gap": 100.14,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 666.0,
+          "limit_l": 666.0,
+          "details": "49560-AK55: 120 NO / 49560-AM48: 100 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 122.3,
+          "total_qty": 260.0,
+          "available": 260.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2600.0,
+          "limit_l": 666.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 489.2,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 666.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 2501,
+        "mode": "On",
+        "critical": "Clay"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 450.18,
+          "total_qty": 220.0,
+          "available": 120.0,
+          "gap": 330.18,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 666.0,
+          "limit_l": 666.0,
+          "details": "49560-AK55: 120 NO / 49560-AM48: 100 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 250.1,
+          "total_qty": 260.0,
+          "available": 260.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2600.0,
+          "limit_l": 666.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 1000.4,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.4,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 666.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 666,
+        "mode": "On",
+        "critical": "TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 119.88,
+          "total_qty": 220.0,
+          "available": 220.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1222.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 66.6,
+          "total_qty": 260.0,
+          "available": 140.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1400.0,
+          "limit_l": 1222.0,
+          "details": "49560-R666: 120 OK / 49560-R800: 140 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.4,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 667,
+        "mode": "On",
+        "critical": "TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 120.06,
+          "total_qty": 220.0,
+          "available": 220.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1222.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 66.7,
+          "total_qty": 260.0,
+          "available": 140.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1400.0,
+          "limit_l": 1222.0,
+          "details": "49560-R666: 120 OK / 49560-R800: 140 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.8,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1000,
+        "mode": "On",
+        "critical": "TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 180.0,
+          "total_qty": 220.0,
+          "available": 220.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1222.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 100.0,
+          "total_qty": 260.0,
+          "available": 140.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1400.0,
+          "limit_l": 1222.0,
+          "details": "49560-R666: 120 OK / 49560-R800: 140 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 400.0,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1200,
+        "mode": "On",
+        "critical": "TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 216.0,
+          "total_qty": 220.0,
+          "available": 220.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1222.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 120.0,
+          "total_qty": 260.0,
+          "available": 140.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1400.0,
+          "limit_l": 1222.0,
+          "details": "49560-R666: 120 OK / 49560-R800: 140 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 480.0,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1222,
+        "mode": "On",
+        "critical": "TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 219.96,
+          "total_qty": 220.0,
+          "available": 220.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1222.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 122.2,
+          "total_qty": 260.0,
+          "available": 140.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R800",
+          "max_l": 1400.0,
+          "limit_l": 1222.0,
+          "details": "49560-R666: 120 NO / 49560-R800: 140 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 488.8,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1223,
+        "mode": "On",
+        "critical": "TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 220.14,
+          "total_qty": 220.0,
+          "available": 220.0,
+          "gap": 0.14,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1222.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 122.3,
+          "total_qty": 260.0,
+          "available": 140.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R800",
+          "max_l": 1400.0,
+          "limit_l": 1222.0,
+          "details": "49560-R666: 120 NO / 49560-R800: 140 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 489.2,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 2501,
+        "mode": "On",
+        "critical": "TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 450.18,
+          "total_qty": 220.0,
+          "available": 220.0,
+          "gap": 230.18,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1222.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 250.1,
+          "total_qty": 260.0,
+          "available": 140.0,
+          "gap": 110.1,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1400.0,
+          "limit_l": 1222.0,
+          "details": "49560-R666: 120 NO / 49560-R800: 140 NO"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 1000.4,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.4,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 1222.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 666,
+        "mode": "On",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 119.88,
+          "total_qty": 220.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-AK55",
+          "max_l": 666.0,
+          "limit_l": 666.0,
+          "details": "49560-AK55: 120 OK / 49560-AM48: 100 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 66.6,
+          "total_qty": 260.0,
+          "available": 140.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1400.0,
+          "limit_l": 666.0,
+          "details": "49560-R666: 120 OK / 49560-R800: 140 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.4,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 666.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 667,
+        "mode": "On",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 120.06,
+          "total_qty": 220.0,
+          "available": 120.0,
+          "gap": 0.06,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 666.0,
+          "limit_l": 666.0,
+          "details": "49560-AK55: 120 NO / 49560-AM48: 100 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 66.7,
+          "total_qty": 260.0,
+          "available": 140.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1400.0,
+          "limit_l": 666.0,
+          "details": "49560-R666: 120 OK / 49560-R800: 140 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.8,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 666.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1000,
+        "mode": "On",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 180.0,
+          "total_qty": 220.0,
+          "available": 120.0,
+          "gap": 60.0,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 666.0,
+          "limit_l": 666.0,
+          "details": "49560-AK55: 120 NO / 49560-AM48: 100 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 100.0,
+          "total_qty": 260.0,
+          "available": 140.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1400.0,
+          "limit_l": 666.0,
+          "details": "49560-R666: 120 OK / 49560-R800: 140 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 400.0,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 666.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1200,
+        "mode": "On",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 216.0,
+          "total_qty": 220.0,
+          "available": 120.0,
+          "gap": 96.0,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 666.0,
+          "limit_l": 666.0,
+          "details": "49560-AK55: 120 NO / 49560-AM48: 100 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 120.0,
+          "total_qty": 260.0,
+          "available": 140.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1400.0,
+          "limit_l": 666.0,
+          "details": "49560-R666: 120 OK / 49560-R800: 140 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 480.0,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 666.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1222,
+        "mode": "On",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 219.96,
+          "total_qty": 220.0,
+          "available": 120.0,
+          "gap": 99.96,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 666.0,
+          "limit_l": 666.0,
+          "details": "49560-AK55: 120 NO / 49560-AM48: 100 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 122.2,
+          "total_qty": 260.0,
+          "available": 140.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R800",
+          "max_l": 1400.0,
+          "limit_l": 666.0,
+          "details": "49560-R666: 120 NO / 49560-R800: 140 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 488.8,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 666.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 1223,
+        "mode": "On",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 220.14,
+          "total_qty": 220.0,
+          "available": 120.0,
+          "gap": 100.14,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 666.0,
+          "limit_l": 666.0,
+          "details": "49560-AK55: 120 NO / 49560-AM48: 100 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 122.3,
+          "total_qty": 260.0,
+          "available": 140.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R800",
+          "max_l": 1400.0,
+          "limit_l": 666.0,
+          "details": "49560-R666: 120 NO / 49560-R800: 140 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 489.2,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 666.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "LAB49560 - HXTL",
+        "qty_to_make": 2501,
+        "mode": "On",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 450.18,
+          "total_qty": 220.0,
+          "available": 120.0,
+          "gap": 330.18,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 666.0,
+          "limit_l": 666.0,
+          "details": "49560-AK55: 120 NO / 49560-AM48: 100 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 250.1,
+          "total_qty": 260.0,
+          "available": 140.0,
+          "gap": 110.1,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1400.0,
+          "limit_l": 666.0,
+          "details": "49560-R666: 120 NO / 49560-R800: 140 NO"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 1000.4,
+          "total_qty": 1000.0,
+          "available": 1000.0,
+          "gap": 0.4,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 2500.0,
+          "limit_l": 666.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 666,
+        "mode": "Off",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 119.88,
+          "total_qty": 350.0,
+          "available": 350.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1944.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 66.6,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.4,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 667,
+        "mode": "Off",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 120.06,
+          "total_qty": 350.0,
+          "available": 350.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1944.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 66.7,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.8,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1000,
+        "mode": "Off",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 180.0,
+          "total_qty": 350.0,
+          "available": 350.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1944.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 100.0,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 400.0,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1200,
+        "mode": "Off",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 216.0,
+          "total_qty": 350.0,
+          "available": 350.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1944.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 120.0,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 480.0,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1222,
+        "mode": "Off",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 219.96,
+          "total_qty": 350.0,
+          "available": 350.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1944.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 122.2,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 2.2,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 488.8,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1223,
+        "mode": "Off",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 220.14,
+          "total_qty": 350.0,
+          "available": 350.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1944.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 122.3,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 2.3,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 489.2,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 2501,
+        "mode": "Off",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 450.18,
+          "total_qty": 350.0,
+          "available": 350.0,
+          "gap": 100.18,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1944.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 250.1,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 130.1,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 1000.4,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 666,
+        "mode": "On",
+        "critical": "Clay"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 119.88,
+          "total_qty": 350.0,
+          "available": 200.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-AM48",
+          "max_l": 1111.0,
+          "limit_l": 1111.0,
+          "details": "49560-AK55: 200 OK / 49560-AM48: 150 OK"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 66.6,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.4,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 667,
+        "mode": "On",
+        "critical": "Clay"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 120.06,
+          "total_qty": 350.0,
+          "available": 200.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-AM48",
+          "max_l": 1111.0,
+          "limit_l": 1111.0,
+          "details": "49560-AK55: 200 OK / 49560-AM48: 150 OK"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 66.7,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.8,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1000,
+        "mode": "On",
+        "critical": "Clay"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 180.0,
+          "total_qty": 350.0,
+          "available": 200.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-AK55",
+          "max_l": 1111.0,
+          "limit_l": 1111.0,
+          "details": "49560-AK55: 200 OK / 49560-AM48: 150 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 100.0,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 400.0,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1200,
+        "mode": "On",
+        "critical": "Clay"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 216.0,
+          "total_qty": 350.0,
+          "available": 200.0,
+          "gap": 16.0,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1111.0,
+          "limit_l": 1111.0,
+          "details": "49560-AK55: 200 NO / 49560-AM48: 150 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 120.0,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 480.0,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1222,
+        "mode": "On",
+        "critical": "Clay"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 219.96,
+          "total_qty": 350.0,
+          "available": 200.0,
+          "gap": 19.96,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1111.0,
+          "limit_l": 1111.0,
+          "details": "49560-AK55: 200 NO / 49560-AM48: 150 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 122.2,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 2.2,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 488.8,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1223,
+        "mode": "On",
+        "critical": "Clay"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 220.14,
+          "total_qty": 350.0,
+          "available": 200.0,
+          "gap": 20.14,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1111.0,
+          "limit_l": 1111.0,
+          "details": "49560-AK55: 200 NO / 49560-AM48: 150 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 122.3,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 2.3,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 489.2,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 2501,
+        "mode": "On",
+        "critical": "Clay"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 450.18,
+          "total_qty": 350.0,
+          "available": 200.0,
+          "gap": 250.18,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1111.0,
+          "limit_l": 1111.0,
+          "details": "49560-AK55: 200 NO / 49560-AM48: 150 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 250.1,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 130.1,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 1000.4,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 666,
+        "mode": "On",
+        "critical": "TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 119.88,
+          "total_qty": 350.0,
+          "available": 350.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1944.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 66.6,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1200.0,
+          "limit_l": 1200.0,
+          "details": "49560-R666: 120 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.4,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 667,
+        "mode": "On",
+        "critical": "TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 120.06,
+          "total_qty": 350.0,
+          "available": 350.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1944.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 66.7,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1200.0,
+          "limit_l": 1200.0,
+          "details": "49560-R666: 120 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.8,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1000,
+        "mode": "On",
+        "critical": "TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 180.0,
+          "total_qty": 350.0,
+          "available": 350.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1944.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 100.0,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1200.0,
+          "limit_l": 1200.0,
+          "details": "49560-R666: 120 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 400.0,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1200,
+        "mode": "On",
+        "critical": "TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 216.0,
+          "total_qty": 350.0,
+          "available": 350.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1944.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 120.0,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1200.0,
+          "limit_l": 1200.0,
+          "details": "49560-R666: 120 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 480.0,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1222,
+        "mode": "On",
+        "critical": "TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 219.96,
+          "total_qty": 350.0,
+          "available": 350.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1944.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 122.2,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 2.2,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1200.0,
+          "details": "49560-R666: 120 NO"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 488.8,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1223,
+        "mode": "On",
+        "critical": "TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 220.14,
+          "total_qty": 350.0,
+          "available": 350.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 1944.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 122.3,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 2.3,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1200.0,
+          "details": "49560-R666: 120 NO"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 489.2,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 2501,
+        "mode": "On",
+        "critical": "TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Total",
+          "required_qty": 450.18,
+          "total_qty": 350.0,
+          "available": 350.0,
+          "gap": 100.18,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1944.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 250.1,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 130.1,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1200.0,
+          "details": "49560-R666: 120 NO"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 1000.4,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1200.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 666,
+        "mode": "On",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 119.88,
+          "total_qty": 350.0,
+          "available": 200.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-AM48",
+          "max_l": 1111.0,
+          "limit_l": 1111.0,
+          "details": "49560-AK55: 200 OK / 49560-AM48: 150 OK"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 66.6,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1200.0,
+          "limit_l": 1111.0,
+          "details": "49560-R666: 120 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.4,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 667,
+        "mode": "On",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 120.06,
+          "total_qty": 350.0,
+          "available": 200.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-AM48",
+          "max_l": 1111.0,
+          "limit_l": 1111.0,
+          "details": "49560-AK55: 200 OK / 49560-AM48: 150 OK"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 66.7,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1200.0,
+          "limit_l": 1111.0,
+          "details": "49560-R666: 120 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 266.8,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1000,
+        "mode": "On",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 180.0,
+          "total_qty": 350.0,
+          "available": 200.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-AK55",
+          "max_l": 1111.0,
+          "limit_l": 1111.0,
+          "details": "49560-AK55: 200 OK / 49560-AM48: 150 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 100.0,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1200.0,
+          "limit_l": 1111.0,
+          "details": "49560-R666: 120 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 400.0,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1200,
+        "mode": "On",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 216.0,
+          "total_qty": 350.0,
+          "available": 200.0,
+          "gap": 16.0,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1111.0,
+          "limit_l": 1111.0,
+          "details": "49560-AK55: 200 NO / 49560-AM48: 150 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 120.0,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "49560-R666",
+          "max_l": 1200.0,
+          "limit_l": 1111.0,
+          "details": "49560-R666: 120 OK"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 480.0,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1222,
+        "mode": "On",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 219.96,
+          "total_qty": 350.0,
+          "available": 200.0,
+          "gap": 19.96,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1111.0,
+          "limit_l": 1111.0,
+          "details": "49560-AK55: 200 NO / 49560-AM48: 150 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 122.2,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 2.2,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1111.0,
+          "details": "49560-R666: 120 NO"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 488.8,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 1223,
+        "mode": "On",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 220.14,
+          "total_qty": 350.0,
+          "available": 200.0,
+          "gap": 20.14,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1111.0,
+          "limit_l": 1111.0,
+          "details": "49560-AK55: 200 NO / 49560-AM48: 150 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 122.3,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 2.3,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1111.0,
+          "details": "49560-R666: 120 NO"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 489.2,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        }
+      ]
+    },
+    {
+      "filters": {
+        "bom": "BOM-LAB49560-WHITE-001",
+        "warehouse": "PASS49560 - HXTL",
+        "qty_to_make": 2501,
+        "mode": "On",
+        "critical": "Clay + TiO2"
+      },
+      "rows": [
+        {
+          "material": "China Clay Grade A",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 450.18,
+          "total_qty": 350.0,
+          "available": 200.0,
+          "gap": 250.18,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1111.0,
+          "limit_l": 1111.0,
+          "details": "49560-AK55: 200 NO / 49560-AM48: 150 NO"
+        },
+        {
+          "material": "Titanium Dioxide",
+          "unit": "Kg",
+          "rule": "Single",
+          "required_qty": 250.1,
+          "total_qty": 120.0,
+          "available": 120.0,
+          "gap": 130.1,
+          "decision": "SHORT",
+          "pick": "-",
+          "max_l": 1200.0,
+          "limit_l": 1111.0,
+          "details": "49560-R666: 120 NO"
+        },
+        {
+          "material": "Water",
+          "unit": "Litre",
+          "rule": "Total",
+          "required_qty": 1000.4,
+          "total_qty": 3000.0,
+          "available": 3000.0,
+          "gap": 0.0,
+          "decision": "OK",
+          "pick": "-",
+          "max_l": 7500.0,
+          "limit_l": 1111.0,
+          "details": "-"
+        }
+      ]
+    }
+  ]
+}
